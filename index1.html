@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDRICSON Restaurant</title>
+    <link rel="stylesheet" href="index1.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header>
+        <div class="header-inner">
+
+            <a class="brand" href="#top">
+                <img class="brand-logo"
+                     src="Logo.jpeg" alt="Edricson Restaurant logo">
+
+                <div class="brand-text">
+                    <div class="name">
+                        EDRICSON <span>RESTAURANT</span>
+                    </div>
+                    <div class="tagline">
+                        Premium Quality Fast Food
+                    </div>
+                </div>
+            </a>
+
+            <!-- Hamburger button -->
+            <button
+                class="nav-toggle"
+                id="navToggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="mainNav">
+
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- Navigation -->
+            <nav id="mainNav" aria-label="Primary navigation">
+
+                <a href="#top">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#reservation">Reservation</a>
+                <a href="#contact" class="current">Contact</a>
+
+                <button class="cart-info" id="cartButton" type="button">
+    🛒
+    <span id="cartCount">0</span>
+    items —
+    FCFA<span id="cartTotal">0.00</span>
+</button>
+
+            </nav>
+
+        </div>
+
+        
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top">
+
+        <h1>Fine Dining, Timeless Taste</h1>
+
+        <p>
+            Handcrafted dishes made with fresh, local ingredients
+            served in a warm, welcoming space.
+        </p>
+
+        <a href="#reservation" class="btn">
+            Reserve a Table
+        </a>
+
+    </section>
+
+
+    <!-- ================= ABOUT ================= -->
+    <section class="about" id="about">
+
+        <img
+            src="images1/images (7).jpg"
+            alt="Restaurant interior">
+
+        <div class="about-text">
+
+            <h2 class="section-title about-title">
+                Our Story
+            </h2>
+
+            <p>
+                Founded with a passion for authentic flavors,
+                EDRICSON Restaurant brings together traditional
+                recipes and modern technique. Every plate is crafted
+                by our chefs to give you an unforgettable dining
+                experience.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= MENU ================= -->
+    <section id="menu">
+
+        <h2 class="section-title">
+            OUR MENU
+        </h2>
+
+
+        <!-- MENU ROW 1 -->
+        <div class="menu-grid">
+
+            <div class="menu-item">
+
+                <img src="images1/roast fish.JPG" alt="Grilled Salmon">
+
+                <div class="menu-item-body">
+
+                    <h3>
+                        Grilled Salmon
+                        <span class="price">2000FCFA</span>
+                    </h3>
+
+                    <p>
+                        Served with roasted vegetables and lemon
+                        butter sauce.
+                    </p>
+
+                    <button
+                        class="add-cart-btn"
+                        data-dish="Grilled Salmon"
+                        data-price="2000">
+                        Add To Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="menu-item">
+
+                <img src="images1/suya.jpeg" alt="Suya">
+
+                <div class="menu-item-body">
+
+                    <h3>
+                        Suya
+                        <span class="price">1500FCFA</span>
+                    </h3>
+
+                    <p>
+                        Fresh handmade suya in a creamy truffle sauce.
+                    </p>
+
+                    <button
+                        class="add-cart-btn"
+                        data-dish="Suya"
+                        data-price="1500">
+                        Add To Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="menu-item">
+
+                <img src="images1/fishpie.JPG" alt="Fish pie">
+
+                <div class="menu-item-body">
+
+                    <h3>
+                        Fish Pie
+                        <span class="price">1000FCFA</span>
+                    </h3>
+
+                    <p>
+                        Warm fish pie with a molten center, served
+                        with ice cream.
+                    </p>
+
+                    <button
+                        class="add-cart-btn"
+                        data-dish="Fish Pie"
+                        data-price="1000">
+                        Add To Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- MENU ROW 2 -->
+        <div class="menu-grid">
+
+            <div class="menu-item">
+
+                <img src="images1/bobolo.JPG" alt="Ndole and cassava stick">
+
+                <div class="menu-item-body">
+
+                    <h3>
+                        Ndole & Cassava Stick
+                        <span class="price">3,500FCFA</span>
+                    </h3>
+
+                    <p>
+                        A rich bitterleaf peanut stew loaded with beef
+                        and prawns paired perfectly with steamed
+                        cassava sticks.
+                    </p>
+
+                    <button
+                        class="add-cart-btn"
+                        data-dish="Ndole and Cassava Stick"
+                        data-price="3500">
+                        Add To Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="menu-item">
+
+                <img src="images1/rice and chicken.JPG" alt="Fried rice and chicken">
+
+                <div class="menu-item-body">
+
+                    <h3>
+                        Fried Rice & Chicken
+                        <span class="price">2,500FCFA</span>
+                    </h3>
+
+                    <p>
+                        Treat yourself to flavourful golden-fried rice.
+                    </p>
+
+                    <button
+                        class="add-cart-btn"
+                        data-dish="Fried Rice and Chicken"
+                        data-price="2500">
+                        Add To Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="menu-item">
+
+                <img src="images1/egusi.JPG" alt="Water-fufu and egusi soup">
+
+                <div class="menu-item-body">
+
+                    <h3>
+                        Water-Fufu & Egusi Soup
+                        <span class="price">2,500FCFA</span>
+                    </h3>
+
+                    <p>
+                        Savory egusi soup loaded with tender meat paired
+                        with fluffy water-fufu.
+                    </p>
+
+                    <button
+                        class="add-cart-btn"
+                        data-dish="Water-Fufu and Egusi"
+                        data-price="2500">
+                        Add To Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- MENU ROW 3 -->
+        <div class="menu-grid">
+
+            <div class="menu-item">
+
+                <img src="images1/irish.JPG" alt="Fries and suya">
+
+                <div class="menu-item-body">
+
+                    <h3>
+                        Fries & Suya
+                        <span class="price">2000FCFA</span>
+                    </h3>
+
+                    <p>
+                        Grilled suya sliced to perfection, paired with
+                        hot crispy golden fries.
+                    </p>
+
+                    <button
+                        class="add-cart-btn"
+                        data-dish="Fries and Suya"
+                        data-price="2000">
+                        Add To Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="menu-item">
+
+                <img src="images1/ACHU.JPG" alt="Achu">
+
+                <div class="menu-item-body">
+
+                    <h3>
+                        Achu
+                        <span class="price">3,500FCFA</span>
+                    </h3>
+
+                    <p>
+                        A smooth velvety yellow soup infused with
+                        aromatic traditional spices.
+                    </p>
+
+                    <button
+                        class="add-cart-btn"
+                        data-dish="Achu"
+                        data-price="3500">
+                        Add To Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="menu-item">
+
+                <img src="images1/PUFPUF.JPG" alt="Puff-puff with beans">
+
+                <div class="menu-item-body">
+
+                    <h3>
+                        Puff-Puff with Beans
+                        <span class="price">1000FCFA</span>
+                    </h3>
+
+                    <p>
+                        Delicious puff-puff served with flavorful beans.
+                    </p>
+
+                    <button
+                        class="add-cart-btn"
+                        data-dish="Puff-Puff with Beans"
+                        data-price="1000">
+                        Add To Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- MENU ROW 4 -->
+        <div class="menu-grid">
+
+            <div class="menu-item">
+
+                <img src="images1/EKWANG.JPG" alt="Ekwang">
+
+                <div class="menu-item-body">
+
+                    <h3>
+                        Ekwang
+                        <span class="price">2000FCFA</span>
+                    </h3>
+
+                    <p>
+                        A rich traditional meal prepared with cocoyams.
+                    </p>
+
+                    <button
+                        class="add-cart-btn"
+                        data-dish="Ekwang"
+                        data-price="2000">
+                        Add To Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="menu-item">
+
+                <img src="images1/KOKI.JPG" alt="Koki">
+
+                <div class="menu-item-body">
+
+                    <h3>
+                        Koki
+                        <span class="price">1,500FCFA</span>
+                    </h3>
+
+                    <p>
+                        Have a taste of steamed koki beans combined
+                        with plantains.
+                    </p>
+
+                    <button
+                        class="add-cart-btn"
+                        data-dish="Koki"
+                        data-price="1500">
+                        Add To Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="menu-item">
+
+                <img src="images1/CORNCHAFF.JPG" alt="Corn and beans stew">
+
+                <div class="menu-item-body">
+
+                    <h3>
+                        Corn & Beans Stew
+                        <span class="price">1,000FCFA</span>
+                    </h3>
+
+                    <p>
+                        A mixture of corn and beans sauce.
+                    </p>
+
+                    <button
+                        class="add-cart-btn"
+                        data-dish="Corn and Beans Stew"
+                        data-price="1000">
+                        Add To Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+      
+        <div class="menu-grid">
+
+            <div class="menu-item">
+
+                <img src="images1/ERU.JPG" alt="Garri and eru">
+
+                <div class="menu-item-body">
+
+                    <h3>
+                        Garri & Eru
+                        <span class="price">2,000FCFA</span>
+                    </h3>
+
+                    <p>
+                        Soft cooked garri prepared with rich savory eru.
+                    </p>
+
+                    <button
+                        class="add-cart-btn"
+                        data-dish="Garri and Eru"
+                        data-price="2000">
+                        Add To Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="menu-item">
+
+                <img src="images1/DJ.JPG" alt="Poulet DJ">
+
+                <div class="menu-item-body">
+
+                    <h3>
+                        Poulet DJ
+                        <span class="price">2,500FCFA</span>
+                    </h3>
+
+                    <p>
+                        Perfectly seasoned with ripe plantains and
+                        rice sauce.
+                    </p>
+
+                    <button
+                        class="add-cart-btn"
+                        data-dish="Poulet DJ"
+                        data-price="2500">
+                        Add To Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="menu-item">
+
+                <img src="images1/FUFU.JPG" alt="Fufu and huckle-berry">
+
+                <div class="menu-item-body">
+
+                    <h3>
+                        Fufu & Huckle-Berry
+                        <span class="price">1,500FCFA</span>
+                    </h3>
+
+                    <p>
+                        Bold flavours, savory bites and pure satisfaction.
+                    </p>
+
+                    <button
+                        class="add-cart-btn"
+                        data-dish="Fufu and Huckle-Berry"
+                        data-price="1500">
+                        Add To Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+<section class="cart-section" id="cart">
+
+    <div class="cart-container">
+
+        <h2 class="section-title">
+            YOUR CART
+        </h2>
+
+        <div id="cartItems" class="cart-items">
+
+            <p id="emptyCartMessage" class="empty-cart">
+                Your cart is empty.
+            </p>
+
+        </div>
+
+        <div class="cart-summary">
+
+            <div class="cart-total-row">
+
+                <span>
+                    Total:
+                </span>
+
+                <strong>
+                    <span id="cartSectionTotal">0</span>
+                    FCFA
+                </strong>
+
+            </div>
+
+
+            <div class="cart-actions">
+
+                <button
+                    type="button"
+                    id="clearCartBtn"
+                    class="clear-cart-btn">
+                    Clear Cart
+                </button>
+
+                <button
+                    type="button"
+                    id="checkoutBtn"
+                    class="checkout-btn">
+                    Checkout
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+   
+    <section class="reservation" id="reservation">
+
+        <h2 class="section-title reservation-title">
+            Make a Reservation
+        </h2>
+
+        <form id="reservationForm">
+
+            <input
+                type="text"
+                placeholder="Full Name"
+                required>
+
+            <input
+                type="email"
+                placeholder="Email Address"
+                required>
+
+            <input
+                type="date"
+                required>
+
+            <select required>
+
+                <option value="">Number of Guests</option>
+                <option>1 Guest</option>
+                <option>2 Guests</option>
+                <option>3-4 Guests</option>
+                <option>5+ Guests</option>
+
+            </select>
+
+            <button
+                type="submit"
+                class="btn">
+                Confirm Booking
+            </button>
+
+        </form>
+
+        <p id="formMessage"></p>
+
+    </section>
+
+
+ 
+    <section class="testimonials">
+
+        <h2 class="section-title">
+            What Our Guests Say
+        </h2>
+
+        <div class="testimonial-grid">
+
+            <div class="testimonial-card">
+                "Best dining experience in the city — the service
+                and food were both exceptional."
+                <span>— Amara N.</span>
+            </div>
+
+            <div class="testimonial-card">
+                "Cozy atmosphere and amazing flavors. We'll
+                definitely be back!"
+                <span>— Divine T.</span>
+            </div>
+
+            <div class="testimonial-card">
+                "Every dish felt handcrafted with love.
+                Highly recommend the pasta."
+                <span>— Kevin M.</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT ================= -->
+    <main class="contact-main">
+
+        <!-- Contact information -->
+        <section class="panel info-panel" id="contact">
+
+            <h2 id="info-h">
+                Contact <span>Details</span>
+            </h2>
+
+            <p class="sub">
+                Reach the Edricson team directly — we usually reply
+                within one business day.
+            </p>
+
+
+            <ul class="info-list">
+
+                <li>
+
+                    <span class="info-icon">
+                        <svg viewBox="0 0 24 24"
+                             fill="none"
+                             stroke-width="2"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0Z"/>
+                            <circle cx="12" cy="10" r="3"/>
+
+                        </svg>
+                    </span>
+
+                    <div>
+
+                        <h3>Address</h3>
+
+                        <p>
+                            Commercial Avenue Bamenda Cameroon
+                        </p>
+
+                    </div>
+
+                </li>
+
+
+                <li>
+
+                    <span class="info-icon">
+
+                        <svg viewBox="0 0 24 24"
+                             fill="none"
+                             stroke-width="2"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2
+                            19.79 19.79 0 0 1-8.63-3.07
+                            19.5 19.5 0 0 1-6-6
+                            19.79 19.79 0 0 1-3.07-8.67
+                            A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2
+                            1.72c.127.96.361 1.903.7 2.81
+                            a2 2 0 0 1-.45 2.11L8.09 9.91
+                            a16 16 0 0 0 6 6l1.27-1.27
+                            a2 2 0 0 1 2.11-.45
+                            c.907.339 1.85.573 2.81.7
+                            A2 2 0 0 1 22 16.92Z"/>
+
+                        </svg>
+
+                    </span>
+
+                    <div>
+
+                        <h3>Phone</h3>
+
+                        <a href="tel:+237612679403326">
+                            +237 (612) 679403326
+                        </a>
+
+                    </div>
+
+                </li>
+
+
+                <li>
+
+                    <span class="info-icon">
+
+                        <svg viewBox="0 0 24 24"
+                             fill="none"
+                             stroke-width="2"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <rect x="2" y="4"
+                                  width="20"
+                                  height="16"
+                                  rx="2"/>
+
+                            <path d="m22 6-10 7L2 6"/>
+
+                        </svg>
+
+                    </span>
+
+                    <div>
+
+                        <h3>Email</h3>
+
+                        <a href="mailto:hello@edricsonrestaurant.com">
+                            hello@edricsonrestaurant.com
+                        </a>
+
+                    </div>
+
+                </li>
+
+            </ul>
+
+
+            <!-- Kitchen hours -->
+            <div class="hours-table">
+
+                <h3>Kitchen Hours</h3>
+
+                <div class="hours-row">
+                    <span class="d">Monday – Thursday</span>
+                    <span>11:00 AM – 9:30 PM</span>
+                </div>
+
+                <div class="hours-row today">
+                    <span class="d">Friday – Saturday</span>
+                    <span>11:00 AM – 11:00 PM</span>
+                </div>
+
+                <div class="hours-row">
+                    <span class="d">Sunday</span>
+                    <span>12:00 PM – 8:00 PM</span>
+                </div>
+
+            </div>
+
+
+        
+            <div class="social-row"
+                 aria-label="Social media links">
+
+                <a href="#" aria-label="Facebook">
+
+                    <svg viewBox="0 0 24 24"
+                         fill="none"
+                         stroke-width="2"
+                         stroke-linecap="round"
+                         stroke-linejoin="round">
+
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+
+                    </svg>
+
+                </a>
+
+
+                <a href="#" aria-label="Instagram">
+
+                    <svg viewBox="0 0 24 24"
+                         fill="none"
+                         stroke-width="2"
+                         stroke-linecap="round"
+                         stroke-linejoin="round">
+
+                        <rect x="2" y="2"
+                              width="20"
+                              height="20"
+                              rx="5"/>
+
+                        <circle cx="12" cy="12" r="4"/>
+                        <circle cx="17.5" cy="6.5" r="1"/>
+
+                    </svg>
+
+                </a>
+
+
+                <a href="#" aria-label="X / Twitter">
+
+                    <svg viewBox="0 0 24 24"
+                         fill="none"
+                         stroke-width="2"
+                         stroke-linecap="round"
+                         stroke-linejoin="round">
+
+                        <path d="M4 4l16 16M20 4 4 20"/>
+
+                    </svg>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+     
+        <section class="panel form-panel"
+                 aria-labelledby="form-h">
+
+            <h2 id="form-h">
+                Send a <span>Message</span>
+            </h2>
+
+            <p class="sub">
+                Fill in the form and our team will get back to you shortly.
+            </p>
+
+
+            <form id="contactForm" novalidate>
+
+                <div class="field">
+
+                    <label for="fname">
+                        First name
+                    </label>
+
+                    <input
+                        id="fname"
+                        name="fname"
+                        type="text"
+                        placeholder="Juan"
+                        required>
+
+                </div>
+
+
+                <div class="field">
+
+                    <label for="lname">
+                        Last name
+                    </label>
+
+                    <input
+                        id="lname"
+                        name="lname"
+                        type="text"
+                        placeholder="Dela Cruz"
+                        required>
+
+                </div>
+
+
+                <div class="field full">
+
+                    <label for="email">
+                        Email address
+                    </label>
+
+                    <input
+                        id="email"
+                        name="email"
+                        type="email"
+                        placeholder="you@example.com"
+                        required>
+
+                </div>
+
+
+                <div class="field full">
+
+                    <label for="reason">
+                        Reason for contact
+                    </label>
+
+                    <select
+                        id="reason"
+                        name="reason"
+                        required>
+
+                        <option value="" disabled selected>
+                            Choose one
+                        </option>
+
+                        <option>Table reservation</option>
+                        <option>Catering events</option>
+                        <option>Feedback</option>
+                        <option>Careers</option>
+                        <option>Other</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="field full">
+
+                    <label for="message">
+                        Message
+                    </label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        placeholder="Tell us how we can help..."
+                        required></textarea>
+
+                </div>
+
+
+                <div
+                    class="form-status"
+                    id="formStatus"
+                    role="status">
+                </div>
+
+
+                <div class="submit-row">
+
+                    <button
+                        class="submit"
+                        type="submit">
+                        Send Message
+                    </button>
+
+                    <span class="form-note">
+                        We never share your details with third parties.
+                    </span>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+ 
+    <footer>
+
+        <div class="socials">
+
+            <a href="#">F</a>
+            <a href="#">I</a>
+            <a href="#">T</a>
+
+        </div>
+
+        <p>
+            2026 EDRICSON RESTAURANT.
+            All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="index.js"></script>
+
+</body>
+</html>
